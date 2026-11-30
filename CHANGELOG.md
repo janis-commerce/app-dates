@@ -2,7 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
-[Unreleased]
+## [Unreleased]
+
+### Changed
+
+- **Internal** The Slack notice for each published version now comes from the organization reusable workflow, so the repo no longer keeps its own notification scripts and webhook secret [ATR-3160](https://janiscommerce.atlassian.net/browse/ATR-3160)
+- **Internal** `package-lock.json` is no longer ignored by git, so the lockfile can be versioned [ATR-3160](https://janiscommerce.atlassian.net/browse/ATR-3160)
+
+### Removed
+
+- **Internal** The workflow that regenerated and auto-committed the README on every tag was removed; the README is now maintained by hand [ATR-3160](https://janiscommerce.atlassian.net/browse/ATR-3160)
+- **Internal** Text accidentally pasted from a GitHub page and the unused `RELEASE_NOTES.md` entry were removed from `.gitignore` [ATR-3160](https://janiscommerce.atlassian.net/browse/ATR-3160)
 
 ## [1.5.0] - 2025-08-01
 
