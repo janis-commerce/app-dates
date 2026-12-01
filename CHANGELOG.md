@@ -7,7 +7,7 @@ All notable changes to this project will be documented in this file.
 ### Changed
 
 - **Internal** The Slack notice for each published version now comes from the organization reusable workflow, so the repo no longer keeps its own notification scripts and webhook secret [ATR-3160](https://janiscommerce.atlassian.net/browse/ATR-3160)
-- **Internal** `package-lock.json` is no longer ignored by git, so the lockfile can be versioned [ATR-3160](https://janiscommerce.atlassian.net/browse/ATR-3160)
+- **Internal** `package-lock.json` is now versioned, so every install resolves the same dependency tree [ATR-3160](https://janiscommerce.atlassian.net/browse/ATR-3160)
 
 ### Removed
 
