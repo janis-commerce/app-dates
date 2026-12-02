@@ -7,8 +7,8 @@
 	"scripts": {
 		"lint": "eslint .",
 		"prepare": "husky install",
-		"test": "export TEST_ENV=true; mocha --exit -R nyan --recursive tests/",
-		"test:ci": "export NODE_ENV=development; c8 --reporter=lcov --reporter=text mocha --exit --recursive tests/",
+		"test": "export TEST_ENV=true TZ=America/Argentina/Buenos_Aires; mocha --exit -R nyan --recursive tests/",
+		"test:ci": "export NODE_ENV=development TZ=America/Argentina/Buenos_Aires; c8 --reporter=lcov --reporter=text mocha --exit --recursive tests/",
 		"coverage": "nyc npm test"
 	},
 	"files": [
